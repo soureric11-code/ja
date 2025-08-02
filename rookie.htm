@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ja Morant - NBA Debut & Rookie Year</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --grizzlies-navy: #12173F;
+      --grizzlies-blue: #5D76A9;
+      --grizzlies-light: #BAC6D2;
+      --background-light: #F2F5F9;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--background-light);
+      color: var(--grizzlies-navy);
+      padding: 0 20px 60px;
+      max-width: 800px;
+      margin: 100px auto 60px;
+      line-height: 1.7;
+      scroll-behavior: smooth;
+      position: relative;
+    }
+
+    #homeBtn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: var(--grizzlies-blue);
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.3s ease;
+      z-index: 999;
+    }
+
+    #homeBtn:hover {
+      background-color: var(--grizzlies-light);
+      color: var(--grizzlies-navy);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      color: var(--grizzlies-blue);
+    }
+
+    main p {
+      margin-bottom: 20px;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+      font-size: 1.1rem;
+    }
+
+    main p.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .faq {
+      margin-top: 60px;
+    }
+
+    .faq h2 {
+      font-size: 1.8rem;
+      color: var(--grizzlies-blue);
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .faq-item {
+      margin-bottom: 20px;
+      border: 1px solid var(--grizzlies-light);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      background: white;
+      padding: 15px 20px;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--grizzlies-navy);
+    }
+
+    .faq-answer {
+      padding: 0 20px;
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.4s ease, padding 0.4s ease, opacity 0.4s ease;
+    }
+
+    .faq-answer.open {
+      padding: 15px 20px;
+      max-height: 500px;
+      opacity: 1;
+    }
+
+    footer {
+      margin-top: 80px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--grizzlies-navy);
+    }
+  </style>
+</head>
+
+<body>
+
+  <a href="homepage.htm" id="homeBtn">Home</a>
+
+  <header>
+    <h1>Ja Morant - NBA Debut & Rookie Year</h1>
+  </header>
+
+  <main>
+    <p>Ja Morant was selected as the <strong>2nd overall pick</strong> in the <mark>2019 NBA Draft</mark> by the Memphis Grizzlies, marking the beginning of his professional career. His explosive athleticism and court vision quickly made him a fan favorite.</p>
+
+    <p>Morant made his NBA debut on October 23, 2019, against the Miami Heat, recording <strong>17 points</strong> and <strong>6 assists</strong>. Over the course of the season, he demonstrated incredible skill and confidence, averaging <mark>17.8 points</mark>, <mark>7.3 assists</mark>, and <mark>3.9 rebounds</mark> per game.</p>
+
+    <p>His performance earned him the <strong>2019-2020 NBA Rookie of the Year</strong> award, and he was selected to the NBA All-Rookie First Team. Ja’s highlight-reel dunks and clutch plays established him as one of the league’s brightest young stars.</p>
+
+    <p>The Memphis Grizzlies finished the season with a strong record, fueled by Morant’s leadership and dynamic playmaking.</p>
+
+    <section class="faq">
+      <h2>Q&A</h2>
+
+      <div class="faq-item">
+        <div class="faq-question" role="button" tabindex="0" aria-expanded="false" aria-controls="a1" id="q1">When did Ja Morant make his NBA debut?</div>
+        <div class="faq-answer" id="a1" role="region" aria-labelledby="q1" hidden aria-live="polite" tabindex="0">
+          Ja Morant debuted on October 23, 2019, against the Miami Heat.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" role="button" tabindex="0" aria-expanded="false" aria-controls="a2" id="q2">What were Ja's rookie year averages?</div>
+        <div class="faq-answer" id="a2" role="region" aria-labelledby="q2" hidden aria-live="polite" tabindex="0">
+          He averaged 17.8 points, 7.3 assists, and 3.9 rebounds per game.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" role="button" tabindex="0" aria-expanded="false" aria-controls="a3" id="q3">Which awards did Ja win in his rookie year?</div>
+        <div class="faq-answer" id="a3" role="region" aria-labelledby="q3" hidden aria-live="polite" tabindex="0">
+          He won the NBA Rookie of the Year award and was named to the NBA All-Rookie First Team.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Created by Eric Sour | <a href="homepage.htm" style="color: var(--grizzlies-blue); text-decoration: none;">Back to Home</a></p>
+  </footer>
+
+  <script>
+    // Fade-in paragraphs on scroll
+    const paragraphs = document.querySelectorAll('main p');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    paragraphs.forEach(p => observer.observe(p));
+
+    // FAQ Toggle
+    const questions = document.querySelectorAll('.faq-question');
+    questions.forEach(q => {
+      q.addEventListener('click', toggleFaq);
+      q.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          toggleFaq.call(q);
+        }
+      });
+    });
+
+    function toggleFaq() {
+      const expanded = this.getAttribute('aria-expanded') === 'true';
+      this.setAttribute('aria-expanded', !expanded);
+      const answer = document.getElementById(this.getAttribute('aria-controls'));
+      answer.hidden = expanded;
+      answer.classList.toggle('open', !expanded);
+    }
+  </script>
+
+</body>
+</html>

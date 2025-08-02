@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ja Morant - Homepage</title>
+  <meta name="author" content="Eric Sour">
+  <meta name="description" content="Explore the journey of Ja Morant through his career arcs.">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --grizzlies-navy: #12173F;
+      --grizzlies-blue: #5D76A9;
+      --grizzlies-light: #BAC6D2;
+      --background-light: #F2F5F9;
+    }
+
+    * {
+      box-sizing: border-box;
+      padding: 0;
+      margin: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--background-light);
+      color: var(--grizzlies-navy);
+      padding-bottom: 120px; /* enough space for footer */
+    }
+
+    header {
+      background: var(--grizzlies-navy);
+      color: var(--grizzlies-light);
+      text-align: center;
+      padding: 40px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    header img {
+      width: 60px;
+      height: 60px;
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      margin: 0;
+    }
+
+    header p {
+      width: 100%;
+      text-align: center;
+      font-size: 1.1rem;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 480px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+      header h1 {
+        font-size: 1.8rem;
+      }
+    }
+
+    .arc-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 40px 20px;
+      gap: 30px;
+    }
+
+    .arc {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      width: 300px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-decoration: none;
+      color: inherit;
+      position: relative;
+      overflow: hidden; /* needed for ripple */
+    }
+
+    .arc:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .arc:hover img {
+      transform: scale(1.05);
+      transition: transform 0.3s ease;
+    }
+
+    .arc img {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      object-position: top;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .arc-content {
+      padding: 20px;
+    }
+
+    .arc-content h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: var(--grizzlies-blue);
+    }
+
+    .arc-content p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    /* Ripple effect */
+    .arc:after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      width: 100px;
+      height: 100px;
+      background: rgba(93, 118, 169, 0.3);
+      transform: scale(0);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.5s ease, opacity 1s ease;
+      top: 50%;
+      left: 50%;
+      transform-origin: center;
+      translate: -50% -50%;
+    }
+
+    .arc:active:after {
+      transform: scale(2);
+      opacity: 1;
+      transition: 0s;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: var(--grizzlies-navy);
+      color: var(--grizzlies-light);
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      z-index: 100;
+    }
+
+    footer a {
+      color: var(--grizzlies-blue);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Back to top button */
+    #backToTop {
+      position: fixed;
+      bottom: 90px;
+      right: 30px;
+      background-color: var(--grizzlies-blue);
+      color: white;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 50%;
+      font-size: 20px;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      display: none;
+      z-index: 1000;
+      transition: background-color 0.3s ease;
+    }
+
+    #backToTop:hover {
+      background-color: var(--grizzlies-navy);
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <img src="https://upload.wikimedia.org/wikipedia/en/3/3f/Memphis_Grizzlies.svg" alt="Memphis Grizzlies Logo">
+    <h1>Ja Morant Career Arcs</h1>
+    <p>Explore Ja's journey from backyard drills to NBA superstardom</p>
+  </header>
+
+  <main class="arc-container">
+
+    <!-- Early Life -->
+    <a href="early.htm#early-life" class="arc">
+      <img src="Images/earlyja.jpg" alt="Ja Morant early life placeholder">
+      <div class="arc-content">
+        <h3>Early Life</h3>
+        <p>From Dalzell, SC to backyard training with his dad, Ja’s roots shaped his future stardom.</p>
+      </div>
+    </a>
+
+    <!-- College -->
+    <a href="college.htm#college-career" class="arc">
+      <img src="Images/collegeja.jpg" alt="Ja Morant Murray State placeholder">
+      <div class="arc-content">
+        <h3>College Career</h3>
+        <p>Lighting up Murray State and NCAA fans alike, Ja soared as a mid-major phenom.</p>
+      </div>
+    </a>
+
+    <!-- NBA Debut -->
+    <a href="rookie.htm#nba-career" class="arc">
+      <img src="Images/rookieja.webp" alt="Ja Morant NBA rookie season placeholder">
+      <div class="arc-content">
+        <h3>NBA Debut & Rookie Year</h3>
+        <p>Drafted #2 overall in 2019, Ja made an immediate splash and earned Rookie of the Year honors.</p>
+      </div>
+    </a>
+
+    <!-- All-Star -->
+    <a href="allstar.htm#nba-career" class="arc">
+      <img src="Images/jaallstar.avif" alt="Ja Morant All-Star placeholder">
+      <div class="arc-content">
+        <h3>All-Star & Playoff Breakout</h3>
+        <p>Electrifying dunks, All-NBA selections, and unforgettable playoff moments defined this era.</p>
+      </div>
+    </a>
+
+    <!-- Comeback -->
+    <a href="ja.html#nba-career" class="arc">
+      <img src="Images/jawemby.jpg" alt="Ja Morant comeback placeholder">
+      <div class="arc-content">
+        <h3>Setbacks & Comeback</h3>
+        <p>Injuries and suspensions tested his resolve. Ja’s journey continues with strength and growth.</p>
+      </div>
+    </a>
+
+  </main>
+
+  <button id="backToTop" title="Back to top">↑</button>
+
+  <footer>
+    <p>Created by Eric Sour | <a href="jamorant.htm">View Full Biography</a></p>
+  </footer>
+
+  <script>
+    const backToTopBtn = document.getElementById('backToTop');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        backToTopBtn.style.display = 'block';
+      } else {
+        backToTopBtn.style.display = 'none';
+      }
+    });
+
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+
+</body>
+</html>

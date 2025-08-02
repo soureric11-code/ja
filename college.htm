@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ja Morant - College Career</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --grizzlies-navy: #12173F;
+      --grizzlies-blue: #5D76A9;
+      --grizzlies-light: #BAC6D2;
+      --background-light: #F2F5F9;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--background-light);
+      color: var(--grizzlies-navy);
+      max-width: 800px;
+      margin: 100px auto 60px;
+      padding: 0 20px;
+      line-height: 1.7;
+      scroll-behavior: smooth;
+      position: relative;
+    }
+
+    #homeBtn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: var(--grizzlies-blue);
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.3s ease;
+      z-index: 999;
+      user-select: none;
+    }
+    #homeBtn:hover {
+      background-color: var(--grizzlies-light);
+      color: var(--grizzlies-navy);
+    }
+    #homeBtn:focus {
+      outline: 3px solid #90b3ff;
+      outline-offset: 3px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: var(--grizzlies-blue);
+    }
+
+    main p {
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    main p.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    mark {
+      background-color: var(--grizzlies-blue);
+      color: white;
+      padding: 0 5px;
+      border-radius: 3px;
+      font-weight: 600;
+    }
+
+    strong {
+      color: var(--grizzlies-navy);
+    }
+
+    a {
+      color: var(--grizzlies-blue);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .faq {
+      margin-top: 60px;
+    }
+
+    .faq h2 {
+      font-size: 1.8rem;
+      color: var(--grizzlies-blue);
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .faq-item {
+      border: 1px solid var(--grizzlies-light);
+      border-radius: 8px;
+      margin-bottom: 20px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      background: white;
+      color: var(--grizzlies-navy);
+      font-weight: 600;
+      padding: 15px 20px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .faq-question:hover, .faq-question:focus {
+      background: var(--grizzlies-light);
+      outline: none;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      padding: 0 20px;
+      transition: max-height 0.4s ease, padding 0.4s ease, opacity 0.4s ease;
+      font-size: 1rem;
+      color: var(--grizzlies-navy);
+    }
+
+    .faq-answer.open {
+      max-height: 500px;
+      opacity: 1;
+      padding: 15px 20px;
+    }
+
+    footer {
+      margin-top: 80px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--grizzlies-navy);
+    }
+
+  </style>
+</head>
+<body>
+
+  <a href="homepage.htm" id="homeBtn" aria-label="Back to Homepage" title="Back to Homepage">🏠 Home</a>
+
+  <header>
+    <h1>Ja Morant - College Career</h1>
+  </header>
+
+  <main>
+    <p>Ja Morant committed to Murray State University in September 2016, where he quickly established himself as a dynamic playmaker. As a freshman, he averaged <strong>12.7 points</strong>, <strong>6.5 assists</strong>, and <strong>6.3 rebounds</strong> per game, showcasing his all-around skills and earning the Ohio Valley Conference (OVC) Freshman of the Year award.</p>
+
+    <p>In his sophomore year, Morant elevated his game further by averaging a spectacular <mark>24.5 points</mark>, <mark>10 assists</mark>, and <mark>5.7 rebounds</mark> per game, becoming one of the top guards in college basketball. His electrifying style and leadership helped lead Murray State to the NCAA Tournament, where he captured national attention with his highlight-reel dunks and court vision.</p>
+
+    <p>Morant was named the OVC Player of the Year and received multiple All-American honors. His spectacular season culminated with him declaring for the <strong>2019 NBA Draft</strong>, where he was selected 2nd overall by the Memphis Grizzlies.</p>
+
+    <p>His time at Murray State was transformative, propelling him from a mid-major recruit to one of the most exciting prospects in the nation.</p>
+
+    <section class="faq" aria-label="Ja Morant College Career FAQ">
+      <h2>Fun Facts &amp; Q&A</h2>
+
+      <div class="faq-item">
+        <div class="faq-question" role="button" tabindex="0" aria-expanded="false" aria-controls="answer1" id="q1">How did Ja perform in his freshman year?</div>
+        <div class="faq-answer" id="answer1" role="region" aria-labelledby="q1" hidden tabindex="0" aria-live="polite">
+          He averaged 12.7 points, 6.5 assists, and 6.3 rebounds, earning OVC Freshman of the Year honors.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" role="button" tabindex="0" aria-expanded="false" aria-controls="answer2" id="q2">What awards did Ja win in college?</div>
+        <div class="faq-answer" id="answer2" role="region" aria-labelledby="q2" hidden tabindex="0" aria-live="polite">
+          He won OVC Player of the Year and was named an All-American for his sophomore season.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" role="button" tabindex="0" aria-expanded="false" aria-controls="answer3" id="q3">How did Murray State perform during Ja's tenure?</div>
+        <div class="faq-answer" id="answer3" role="region" aria-labelledby="q3" hidden tabindex="0" aria-live="polite">
+          Murray State made the NCAA Tournament, with Ja leading the team to national recognition.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Created by Eric Sour | <a href="homepage.htm" style="color: var(--grizzlies-blue); text-decoration: none;">Back to Home</a></p>
+  </footer>
+
+  <script>
+    // Fade in paragraphs on scroll
+    const paragraphs = document.querySelectorAll('main p');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+    paragraphs.forEach(p => observer.observe(p));
+
+    // FAQ toggle
+    const faqQuestions = document.querySelectorAll('.faq-question');
+    faqQuestions.forEach(q => {
+      q.addEventListener('click', toggleFaq);
+      q.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          toggleFaq.call(q);
+        }
+      });
+    });
+
+    function toggleFaq() {
+      const expanded = this.getAttribute('aria-expanded') === 'true';
+      this.setAttribute('aria-expanded', !expanded);
+      const answer = document.getElementById(this.getAttribute('aria-controls'));
+      answer.hidden = expanded;
+      answer.classList.toggle('open', !expanded);
+    }
+  </script>
+
+</body>
+</html>
